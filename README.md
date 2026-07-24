@@ -1,5 +1,5 @@
 # UAV Mission Control
-
+This project was my first experience in the entire process of developing a drone project.It is an unmanned aerial vehicle platform that can fly autonomously. It has the functions of autonomous path planning and image recognition. The flight information and image recognition data can be transmitted in real time to the ground station.
 This ROS package contains the mission controller, visual detection interface, visual servo control, trajectory optimization helpers, and launch/config files for an autonomous UAV inspection task.
 
 ## Main Contents
